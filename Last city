@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LAST CITY RP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loading">
+  <div class="spinner"></div>
+  <p>مرحبا بك في LAST CITY RP 🇲🇦</p>
+</div>
+
+<!-- Login RP -->
+<div id="login" class="hidden box">
+  <h2>Login RP</h2>
+  <input type="text" placeholder="Username">
+  <input type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- Launcher -->
+<div id="launcher" class="hidden box">
+  <img src="logo.png" class="logo">
+  <h1>LAST CITY</h1>
+  <p class="rp">Moroccan RolePlay Server</p>
+
+  <button onclick="play()">▶ Play</button>
+  <button onclick="connect()">🌐 Connect</button>
+
+  <div class="news">
+    <h3>📰 News</h3>
+    <ul>
+      <li>🚓 Police RP opened</li>
+      <li>🏙️ New city mapping</li>
+      <li>🔥 LAST CITY official launch</li>
+    </ul>
+  </div>
+
+  <div class="server">51.38.205.167:22407</div>
+</div>
+
+<audio id="click" src="click.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>
+* { font-family: Tahoma, Arial; box-sizing: border-box; }
+body { margin:0; height:100vh; background:url("bg.jpg") center/cover no-repeat; color:white; }
+
+#loading {
+  position: fixed; width:100%; height:100%; background:black;
+  display:flex; flex-direction:column; justify-content:center; align-items:center;
+}
+.spinner {
+  width:60px; height:60px; border:6px solid #333; border-top:6px solid red; border-radius:50%; animation: spin 1s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.hidden { display:none; }
+.box { background: rgba(0,0,0,0.75); width:320px; margin:auto; padding:20px; margin-top:15vh; border-radius:10px; text-align:center; }
+
+.logo { width:90px; }
+.rp { color:#ddd; }
+
+input { width:100%; padding:10px; margin:6px 0; border-radius:5px; border:none; }
+button { width:100%; padding:12px; margin-top:8px; background:#b30000; border:none; color:white; font-size:16px; border-radius:6px; cursor:pointer; }
+button:hover { background:#ff1a1a; }
+
+.news { background:rgba(255,255,255,0.05); padding:10px; margin-top:15px; border-radius:6px; text-align:left; }
+.news h3 { margin-top:0; }
+.news ul { padding-left:18px; }
+
+.server { margin-top:10px; font-size:13px; color:#ccc; }
+
+
